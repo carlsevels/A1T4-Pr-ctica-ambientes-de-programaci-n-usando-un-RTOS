@@ -14,7 +14,7 @@
 static uint8_t coloresLED[CANTIDAD_LEDS];
 
 /*
-  Qué hace: Toma los valores guardados de cada LED, calcula un tono distinto de rojo,
+  Toma los valores guardados de cada LED, calcula un tono distinto de rojo,
   verde y azul para cada uno, los manda a la tira y actualiza lo que se ve encendido
 */
 static void aplicarColoresATira(const uint8_t *colores, size_t total) {
